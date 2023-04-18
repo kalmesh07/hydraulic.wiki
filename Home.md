@@ -2,4 +2,5 @@
 |-------|-----------------------|-----------------------------|------|
 |1. | Hydraulic pump |A hydraulic pump is a mechanical source of power that converts mechanical power into hydraulic energy (hydrostatic energy i.e. flow, pressure).Hydrostatic pumps of various types all work on the principle of Pascal's law.  |https://en.wikipedia.org/wiki/Hydraulic_pump|
 |2. |fuse            |When a hydraulic system is damaged, there is generally a rapid flow of hydraulic fluid towards the breach. Most hydraulic fuses detect this flow and seal themselves (or restrict flow) if the flow exceeds a predetermined limit.                |https://en.wikipedia.org/wiki/Fuse_(hydraulic)|
-|3. |Reservoir       |               |https://www.ehp-eg.com/hydraulic-training/hydraulic-circuit-components/hydraulic-reservoirs/|
+|3. |Reservoir       |The hydraulic reservoir is a container for holding the fluid required to supply the system, including a reserve to cover any losses from minor leakage and evaporation. The reservoir can be designed to provide space for fluid expansion, permit air entrained in the fluid to escape, and to help cool the fluid.               |https://www.ehp-eg.com/hydraulic-training/hydraulic-circuit-components/hydraulic-reservoirs/|
+|4. | Hydraulic accumulator |                           |https://en.wikipedia.org/wiki/Hydraulic_accumulator|
